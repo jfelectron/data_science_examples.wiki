@@ -5,23 +5,27 @@
 
    - L2
 
-   -LASSO
+   - LASSO
 
-- Loss functions
 
 
 **Optimization methods**:
 
+  - MAP
+  - MLE
+  - loss functions
+  - disappearing gradient issues
+
 
 **Bayesian Modeling**	
 
-   - Bayes Law:
+    - Bayes Law
 
-    - Bayesian vs. Frequentist:
+    - Bayesian vs. Frequentist
 
-    - Priors:
+    - Priors
 
-     - MCMC:
+    - MCMC
 
 **Bayesian regression**:
 
@@ -33,7 +37,7 @@
 
     - SVM/ kernel-VSM
 
-     - RandomForest
+    - RandomForest
 
 
 Model Validation:
@@ -59,7 +63,7 @@ Neural Networks:
   - backpropagation
   - autoencoders
   - denoising autoencoders
-  -  RNN/LSTM/GRU
+  - RNN/LSTM/GRU
 
 
 
